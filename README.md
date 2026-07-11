@@ -88,18 +88,18 @@ A responsive travel booking website built with HTML, CSS, PHP, and MySQL — fea
 
 <div align="center">
 
- <img src="https://github-readme-stats.vercel.app/api?username=ankkittiwarii&show_icons=true&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=c9d1d9&icon_color=7dd3fc&bg_color=0d1117" width="48%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankkittiwarii&layout=compact&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=c9d1d9&bg_color=0d1117" width="38%"/> 
+<!-- <img src="https://github-readme-stats.vercel.app/api?username=ankkittiwarii&show_icons=true&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=c9d1d9&icon_color=7dd3fc&bg_color=0d1117" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankkittiwarii&layout=compact&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=c9d1d9&bg_color=0d1117" width="38%"/> -->
 
-<img src="https://streak-stats.demolab.com?user=ankkittiwarii&theme=nord&border=7dd3fc&ring=7dd3fc&fire=7dd3fc&currStreakLabel=7dd3fc" width="70%"/> 
+ <img src="https://streak-stats.demolab.com?user=ankkittiwarii&theme=nord&border=7dd3fc&ring=7dd3fc&fire=7dd3fc&currStreakLabel=7dd3fc" width="70%"/> 
 
 </div>
 
-### 🏆 Trophies
+<!-- ### 🏆 Trophies
 
 <div align="center">
 <img src="https://github-profile-trophy.vercel.app/?username=ankkittiwarii&theme=nord&no-frame=true&no-bg=true&column=7&margin-w=8" width="100%"/>
-</div>
+</div> -->
 
 ### 📈 Contribution Activity
 
