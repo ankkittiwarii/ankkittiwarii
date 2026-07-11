@@ -47,7 +47,7 @@ const ankitTiwari = {
 A responsive travel booking website built with HTML, CSS, PHP, and MySQL — featuring user-friendly package browsing, booking flows, and full front-end/back-end integration.
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=ankkittiwarii&repo=northbound-travel-website&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=c9d1d9&icon_color=7dd3fc&bg_color=0d1117" alt="NorthBound Travel Website"/>
+<!-- <img src="https://github-readme-stats.vercel.app/api/pin/?username=ankkittiwarii&repo=northbound-travel-website&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=c9d1d9&icon_color=7dd3fc&bg_color=0d1117" alt="NorthBound Travel Website"/> -->
 </div>
 
 | Layer     | Technology          |
